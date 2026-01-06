@@ -1,48 +1,141 @@
-genrate a staic web application that for electronic store with home page, product listing page, product detail page, and contact us page. use html and css only.
-```html<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Electronic Store</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Docker Nginx Static App</title>
+
+    <!-- INTERNAL CSS -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        body {
+            background-color: #0f172a;
+            color: #e5e7eb;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(90deg, #0ea5e9, #22c55e);
+            padding: 30px;
+            text-align: center;
+            color: #020617;
+        }
+
+        header h1 {
+            font-size: 40px;
+        }
+
+        header p {
+            font-size: 18px;
+            margin-top: 5px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero h2 {
+            font-size: 32px;
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .hero button {
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            background-color: #22c55e;
+            color: #022c22;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .hero button:hover {
+            background-color: #16a34a;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 40px 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: #020617;
+            padding: 25px;
+            width: 250px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 15px;
+        }
+
+        footer {
+            background-color: #020617;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            font-size: 14px;
+            color: #94a3b8;
+        }
+    </style>
 </head>
+
 <body>
+
     <header>
-        <h1>Welcome to the Electronic Store</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="products.html">Products</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
-            </ul>
-        </nav>
+        <h1>Docker + Nginx</h1>
+        <p>Static Web Application</p>
     </header>
 
-    <main>
-        <section class="hero">
-            <h2>Your One-Stop Shop for Electronics</h2>
-            <p>Find the latest gadgets and electronics at unbeatable prices!</p>
-        </section>
+    <section class="hero">
+        <h2>🚀 Welcome to DevOps Practice</h2>
+        <p>This static website is running inside an Nginx container using Docker.</p>
+        <button>Docker Working ✅</button>
+    </section>
 
-        <section class="featured-products">
-            <h2>Featured Products</h2>
-            <div class="product">
-                <h3>Smartphone XYZ</h3>
-                <p>Latest smartphone with cutting-edge features.</p>
-                <a href="product-detail.html">View Details</a>
-            </div>
-            <div class="product">
-                <h3>Laptop ABC</h3>
-                <p>High-performance laptop for all your needs.</p>
-                <a href="product-detail.html">View Details</a>
-            </div>
-        </section>
-    </main>
+    <section class="cards">
+        <div class="card">
+            <h3>Docker</h3>
+            <p>Application is containerized using Docker.</p>
+        </div>
+
+        <div class="card">
+            <h3>Nginx</h3>
+            <p>Nginx serves this static website.</p>
+        </div>
+
+        <div class="card">
+            <h3>DevOps</h3>
+            <p>End-to-end deployment practice.</p>
+        </div>
+    </section>
 
     <footer>
-        <p>&copy; 2024 Electronic Store. All rights reserved.</p>
+        © 2026 | DevOps Practice by Nikhilsai
     </footer>
+
 </body>
 </html>
-```
